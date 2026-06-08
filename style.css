@@ -1,0 +1,353 @@
+/* --- CSS Reset & Global Layout Variables --- */
+:root {
+    --primary-maroon: #A21C42;
+    --dark-maroon: #73102C;
+    --accent-gold: #F1B434;
+    --light-gold: #FFF4D4;
+    --text-dark: #333333;
+    --text-light: #FFFFFF;
+    --bg-light: #FBF9F6;
+    --font-stack: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-stack);
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+/* --- Typography / Base Utility Layouts --- */
+h2.section-title {
+    text-align: center;
+    margin: 3.5rem 0 2rem 0;
+    font-size: 2rem;
+    color: var(--dark-maroon);
+    position: relative;
+}
+h2.section-title.inverted {
+    color: var(--text-light);
+}
+
+/* --- Top Utility Bar --- */
+.utility-bar {
+    background-color: #F4F4F4;
+    font-size: 0.85rem;
+    padding: 8px 0;
+    border-bottom: 1px solid #E0E0E0;
+}
+.bar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.utility-bar .links a {
+    margin-right: 8px;
+    color: #666;
+}
+.utility-bar .actions a {
+    margin-left: 15px;
+    color: #333;
+}
+.utility-bar .btn-login {
+    background-color: var(--primary-maroon);
+    color: white !important;
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+/* --- Main Navigation Header --- */
+.main-header {
+    background: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo h2 {
+    color: var(--primary-maroon);
+    font-weight: 700;
+}
+.logo h2 span {
+    color: var(--accent-gold);
+}
+.navbar a {
+    margin-left: 25px;
+    font-weight: 600;
+    color: #444;
+}
+.navbar a:hover {
+    color: var(--primary-maroon);
+}
+
+/* --- Hero & Lead Capture Section --- */
+.hero-section {
+    background: linear-gradient(135deg, var(--dark-maroon) 60%, var(--primary-maroon) 100%);
+    color: white;
+    padding: 60px 0;
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: center;
+}
+.hero-banner .badge {
+    background-color: var(--accent-gold);
+    color: #000;
+    padding: 5px 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+.hero-banner h1 {
+    font-size: 2.8rem;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+.hero-banner p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+.btn-primary {
+    background-color: var(--accent-gold);
+    color: #000;
+    padding: 12px 24px;
+    font-weight: bold;
+    border-radius: 4px;
+    display: inline-block;
+}
+.btn-primary:hover {
+    background-color: #e0a328;
+}
+
+/* Form Styling */
+.lead-form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    color: #333;
+}
+.lead-form-container h3 {
+    margin-bottom: 20px;
+    color: var(--dark-maroon);
+    border-bottom: 2px solid var(--accent-gold);
+    padding-bottom: 5px;
+}
+.lead-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.lead-form input, .lead-form select {
+    padding: 12px;
+    border: 1px solid #CCC;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+.btn-submit {
+    background-color: var(--primary-maroon);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+.btn-submit:hover {
+    background-color: var(--dark-maroon);
+}
+
+/* --- Product Grid Section --- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 20px;
+}
+.product-card {
+    background: white;
+    padding: 30px;
+    border-radius: 6px;
+    text-align: center;
+    border-top: 4px solid var(--accent-gold);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.card-icon {
+    font-size: 2.5rem;
+    color: var(--primary-maroon);
+    margin-bottom: 15px;
+}
+.product-card h3 {
+    margin-bottom: 10px;
+    color: #222;
+}
+.product-card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+.card-link {
+    color: var(--primary-maroon);
+    font-weight: bold;
+}
+
+/* --- Digital Banking Section --- */
+.digital-section {
+    background-color: var(--dark-maroon);
+    padding: 50px 0 70px 0;
+}
+.digital-card {
+    padding: 40px 25px;
+    border-radius: 6px;
+    color: white;
+    position: relative;
+    cursor: pointer;
+}
+.pink-bg { background-color: #B02A50; }
+.gold-bg { background-color: #D4991A; color: #000; }
+.maroon-bg { background-color: #801230; }
+
+.digital-card h3 { margin-bottom: 10px; }
+.digital-card p { opacity: 0.9; font-size: 0.9rem; padding-right: 30px;}
+.arrow-btn {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 1.2rem;
+}
+
+/* --- KYC Section --- */
+.kyc-section {
+    padding: 60px 0;
+}
+.kyc-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 50px;
+    align-items: center;
+}
+.kyc-content h2 {
+    color: var(--dark-maroon);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+.kyc-list {
+    list-style: none;
+    margin: 20px 0 30px 0;
+}
+.kyc-list li {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.kyc-list i {
+    color: #2ECC71;
+    margin-right: 10px;
+}
+.kyc-graphic {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--light-gold);
+    height: 300px;
+    border-radius: 50% 20% 50% 30%;
+}
+.circle-promo {
+    background: white;
+    padding: 35px;
+    border-radius: 50%;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 220px;
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.rate-highlight {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--primary-maroon);
+    line-index: 1;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: #222;
+    color: #BBB;
+    padding: 50px 0 20px 0;
+    margin-top: 50px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #333;
+}
+.footer-grid h4 {
+    color: white;
+    margin-bottom: 15px;
+}
+.footer-grid ul {
+    list-style: none;
+}
+.footer-grid ul li {
+    margin-bottom: 8px;
+}
+.footer-grid ul li a:hover {
+    color: var(--accent-gold);
+}
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.85rem;
+}
+
+/* --- Responsiveness (Media Queries) --- */
+@media (max-width: 992px) {
+    .hero-grid, .kyc-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-banner {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        display: none; /* Can be paired with JS for a hamburger toggle menu */
+    }
+    .bar-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
